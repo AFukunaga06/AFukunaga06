@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>フククの作品集</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <div class="portfolio-container">
+    <div class="bg-image"></div>
+    
+    <div class="bg-overlay"></div>
+    
+    <div class="content-card">
+      <header class="header">
+        <h1>フククの作品集</h1>
+        <p>Web開発とデザインのポートフォリオ</p>
+      </header>
+      
+      <div class="portfolio-buttons">
+        <a href="https://ss1.valueserver.jp/afukuku62.b2.valueserver.jp/game_06/fukusample0110.html" class="portfolio-button bg-blue" rel="noopener noreferrer">
+          <span>ゲーム集サンプル</span>
+          <span class="arrow"><i class="fas fa-arrow-right"></i></span>
+        </a>
+        
+        <a href="https://ss1.valueserver.jp/afukuku62.b2.valueserver.jp/CafeLp0402_02/index.html" class="portfolio-button bg-green" rel="noopener noreferrer">
+          <span>カフェのLPページ</span>
+          <span class="arrow"><i class="fas fa-arrow-right"></i></span>
+        </a>
+        
+        <button id="othello-button" class="portfolio-button bg-orange">
+          <span>オセロWEB対戦ゲーム</span>
+          <span class="arrow"><i class="fas fa-arrow-right"></i></span>
+        </button>
+        
+        <button id="sample-images-button" class="portfolio-button bg-teal">
+          <span>サンプル画像</span>
+          <span class="arrow"><i class="fas fa-arrow-right"></i></span>
+        </button>
+        
+        <button id="tools-button" class="portfolio-button bg-purple">
+          <span>便利なツール</span>
+          <span class="arrow"><i class="fas fa-arrow-right"></i></span>
+        </button>
+      </div>
+      
+      <footer class="footer">
+        <p>© <span id="current-year">2025</span> フクク All Rights Reserved</p>
+      </footer>
+    </div>
+    
+    <div id="tools-modal" class="modal">
+      <div class="modal-content">
+        <h2>便利なツール</h2>
+        <div class="tools-list">
+          <a href="https://spending-tracker-app-xj1s7p0s.devinapps.com/" class="tool-button" rel="noopener noreferrer">
+            <span>出金状況管理</span>
+            <span class="arrow"><i class="fas fa-external-link-alt"></i></span>
+          </a>
+          <a href="https://date-insert-app-k92hqug2.devinapps.com/" class="tool-button" rel="noopener noreferrer">
+            <span>持ち物リスト</span>
+            <span class="arrow"><i class="fas fa-external-link-alt"></i></span>
+          </a>
+          <a href="https://daily-checklist-app-4cckstps.devinapps.com/" class="tool-button" rel="noopener noreferrer">
+            <span>日々のチェックリスト</span>
+            <span class="arrow"><i class="fas fa-external-link-alt"></i></span>
+          </a>
+        </div>
+        <button id="close-modal" class="close-button">閉じる</button>
+      </div>
+    </div>
+    
+    <div id="construction-modal" class="modal" style="display: none;">
+      <div class="modal-content">
+        <h2>お知らせ</h2>
+        <p>工事中です</p>
+        <button id="close-construction-modal" class="close-button">閉じる</button>
+      </div>
+    </div>
+  </div>
+  
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
